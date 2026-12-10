@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+spring:
+  mongodb:
+    uri: mongodb://localhost:27016/route_driver
+  data:
+    mongodb:
+      auto-index-creation: true
